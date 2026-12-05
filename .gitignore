@@ -1,0 +1,47 @@
+Compiled files
+
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.class
+
+Python
+
+pycache/
+*.py[cod]
+.venv/
+venv/
+.env
+
+IDE and editors
+
+.vscode/
+.idea/
+*.suo
+*.user
+
+Operating system
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+Logs and temporary files
+
+*.log
+*.tmp
+*.bak
+
+Build directories
+
+build/
+dist/
+out/
+
+Local configuration
+
+config.local
+secrets.json
